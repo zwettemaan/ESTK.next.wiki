@@ -1,3 +1,5 @@
+# Overview
+
 On a Mac, the app under study is located at:
 
 /Applications/Adobe ExtendScript Toolkit CC/ExtendScript Toolkit.app
@@ -113,4 +115,19 @@ find .
 
 A large part of the ESTK is written in ExtendScript - these are the scripts we see under `./Contents/SharedSupport/Required`
 
+# Notes
 
+## ESTK_HTML.swf
+```
+./Contents/SharedSupport/Required/more/ESTK_HTML.swf
+```
+looks like a Flash file. That probably indicates ExtendScript depends on some Flash runtime somewhere, which might pose a bit of a problem in the future when there is no more Flash support.
+
+Will probably try to decompile it. I'll first try https://github.com/jindrapetrik/jpexs-decompiler
+
+## setupEngine.jsx
+
+Small file, not much code in it. Talks to BridgeTalk. 
+
+Comment says: "This file contains code that the own engine (the engine which is visible
+to the user) needs to be loaded with."
