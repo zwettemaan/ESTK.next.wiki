@@ -138,3 +138,20 @@ As far as I can tell, the communication between the client app and ESTK is all d
 
 If we want to replace ESTK, we might need to get a good understanding of how BridgeTalk works.
 
+Visit ./Contents/SharedSupport/Required and do a 
+
+```
+grep -n -r BridgeTalk *
+```
+
+The list of interesting files: 
+
+```
+00globals.jsx
+05targetinfo.jsx
+35omvData.jsx
+73session.jsx
+cdic/01BridgeTalk.jsx
+cdic/11BTBackend.jsx
+more/setupEngine.jsx
+```
