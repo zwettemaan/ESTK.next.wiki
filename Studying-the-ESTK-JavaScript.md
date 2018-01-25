@@ -131,3 +131,10 @@ Small file, not much code in it. Talks to BridgeTalk.
 
 Comment says: "This file contains code that the own engine (the engine which is visible
 to the user) needs to be loaded with."
+
+## BridgeTalk
+
+As far as I can tell, the communication between the client app and ESTK is all done via BridgeTalk.
+
+If we want to replace ESTK, we might need to get a good understanding of how BridgeTalk works.
+
