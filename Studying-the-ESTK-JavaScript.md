@@ -155,3 +155,9 @@ cdic/01BridgeTalk.jsx
 cdic/11BTBackend.jsx
 more/setupEngine.jsx
 ```
+
+The lowest-level file seems to be 01BridgeTalk.jsx
+
+Not yet sure how it works, but it sets up BridgeTalk.prototype.send, BridgeTalk.prototype.sendResult, BridgeTalk.prototype.pump.
+
+Oddly enough it initializes these (and a whole lot of others) all to dummy, empty functions. I suspect the internal code of ESTK will replace these with native functions. 
