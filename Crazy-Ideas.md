@@ -93,5 +93,5 @@ Next experiment: let's try to take those two frameworks and address them directl
 
 Ok, that seems to work. I've moved some stuff to separate pages:
 
-https://github.com/zwettemaan/ESTK.next/wiki/Entry-Points-in-AdobeScCore-AdobeExtendScript-Frameworks
+https://github.com/zwettemaan/ESTK.next/wiki/Entry-Points-in-AdobeScCore-AdobeExtendScript-Frameworks  
 https://github.com/zwettemaan/ESTK.next/wiki/Command-Line-Wrapper
