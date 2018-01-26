@@ -88,3 +88,6 @@ The framework AdobeScCore is what provides ScCore. Some interesting functions ar
 ```
 
 Heaps and heaps more...
+
+Next experiment: let's try to take those two frameworks and address them directly from an external app...
+
