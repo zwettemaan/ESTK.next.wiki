@@ -7,9 +7,9 @@ These two frameworks can be found inside the InDesign app, e.g. for CC 2018 they
 Using the commands
 ```
 nm -g AdobeExtendScript.framework/AdobeExtendScript | c++filt
-nm -g AdobeExtendScript.framework/AdobeExtendScript | c++filt
+nm -g AdobeScCore.framework/AdobeScCore | c++filt
 ```
-and some cleanup resulted in this list:
+and some manual cleanup and sorting resulted in this list:
 ```
 Types: 
 
