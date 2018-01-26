@@ -13,23 +13,12 @@ and some manual cleanup and sorting resulted in this list:
 ```
 Types: 
 
-	ScCore::Broadcaster
-	ScCore::Heap
-	ScCore::LiveMessage
-	ScCore::Lockable
-	ScCore::RegExp
-	ScCore::UnitConverter
-	ScScript::API
-	ScScript::DebugAPI
-	ScScript::EmptyNode
-	ScScript::HiliteAPI
-	ScScript::LiveObjectAPI
-	ScScript::ParserAPI
 	ScCore::Allocator
 	ScCore::Array
 	ScCore::ASInterface
 	ScCore::ASPackage
 	ScCore::BasicArray
+	ScCore::Broadcaster
 	ScCore::Callbacks
 	ScCore::ClassInfo
 	ScCore::Cloneable
@@ -39,34 +28,45 @@ Types:
 	ScCore::File
 	ScCore::FileFilter
 	ScCore::FileWrapper
+	ScCore::Heap
 	ScCore::Listener
 	ScCore::LiveArray
 	ScCore::LiveBase
 	ScCore::LiveCollection
 	ScCore::LiveComponent
+	ScCore::LiveMessage
 	ScCore::LiveObject
 	ScCore::LivePropertyManager
 	ScCore::Localizer
+	ScCore::Lockable
 	ScCore::Message
 	ScCore::ParamInfo
 	ScCore::Refcountable
+	ScCore::RegExp
 	ScCore::Root
 	ScCore::ServiceInfo
 	ScCore::Thread
 	ScCore::TypeInfo
+	ScCore::UnitConverter
 	ScCore::XML
+	ScScript::API
 	ScScript::BinaryNode
 	ScScript::BreakpointInfo
 	ScScript::Callback
+	ScScript::DebugAPI
 	ScScript::Debugger
 	ScScript::Dispatcher
+	ScScript::EmptyNode
 	ScScript::Engine
 	ScScript::ESContext
 	ScScript::FileDisp
 	ScScript::GlobalDialogs
+	ScScript::HiliteAPI
 	ScScript::LabelNode
 	ScScript::ListNode
+	ScScript::LiveObjectAPI
 	ScScript::Node
+	ScScript::ParserAPI
 	ScScript::Preprocessor
 	ScScript::RuntimeError
 	ScScript::ScopeInfo
@@ -1370,4 +1370,5 @@ C++ Methods:
 	ScScript::ValidateData::test_2()
 	ScScript::ValidateData::test_3()
 	ScScript::ValidateData::throwException()
-	ScScript::ValidateData::~ValidateData()```
+	ScScript::ValidateData::~ValidateData()
+```
