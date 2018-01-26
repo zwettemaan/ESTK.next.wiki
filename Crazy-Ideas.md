@@ -9,13 +9,13 @@ file:///SDKs/Adobe/InDesign/InDesignCS11/docs/html/class_i_bridge_talk_utils.htm
 Interesting stuff in the InDesign SDK. When I look at the SnpHelloBridgeTalk.cpp sample, I get to see:
 ```
         PMString bridgeTalkMessage;
-		bridgeTalkMessage.Append("var bt = new BridgeTalk; bt.target = \"illustrator\"; ");
-		bridgeTalkMessage.Append("if( BridgeTalk.isRunning('illustrator') ) {");
-		bridgeTalkMessage.Append(" BridgeTalk.bringToFront('illustrator');");
-		bridgeTalkMessage.Append("} else");
-		bridgeTalkMessage.Append(" bt.body = \"app.bringToFront();\"; ");
-		bridgeTalkMessage.Append("bt.send();");
-		bridgeTalkMessage.SetTranslated();
+	bridgeTalkMessage.Append("var bt = new BridgeTalk; bt.target = \"illustrator\"; ");
+	bridgeTalkMessage.Append("if( BridgeTalk.isRunning('illustrator') ) {");
+	bridgeTalkMessage.Append(" BridgeTalk.bringToFront('illustrator');");
+	bridgeTalkMessage.Append("} else");
+	bridgeTalkMessage.Append(" bt.body = \"app.bringToFront();\"; ");
+	bridgeTalkMessage.Append("bt.send();");
+	bridgeTalkMessage.SetTranslated();
         
         status = Utils<IBridgeTalkUtils>()->PostMessageToBridgeTalk(bridgeTalkMessage) ;
 ```
