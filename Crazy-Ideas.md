@@ -74,5 +74,17 @@ The framework AdobeScCore is what provides ScCore. Some interesting functions ar
 00000000000737b0 T ScCore::ASInterface::~ASInterface()
 0000000000073790 T ScCore::ASInterface::~ASInterface()
 00000000000736e0 T ScCore::ASInterface::~ASInterface()
+...
+00000000000042a0 T ScCore::ServiceInfo::getLanguage() const
+00000000000042f0 T ScCore::ServiceInfo::getParamInfo(int) const
+00000000000042d0 T ScCore::ServiceInfo::getTypeInfo2() const
+00000000000042e0 T ScCore::ServiceInfo::getParamCount() const
+0000000000004300 T ScCore::ServiceInfo::getSampleCode(ScCore::String&) const
+0000000000004310 T ScCore::ServiceInfo::getSampleCode(ScCore::FileSpec&) const
+00000000000042c0 T ScCore::ServiceInfo::getDescription(bool, ScCore::String&) const
+0000000000004410 T ScCore::ServiceInfo::toXML() const
+00000000000042b0 T ScCore::ServiceInfo::getState() const
+...
 ```
 
+Heaps and heaps more...
