@@ -77,7 +77,7 @@ Types:
 	ScScript::UnaryNode
 	ScScript::ValidateData
 
-C functions:
+C functions in ScCore:
 
 	_memchr16
 	_ScAtomicDec
