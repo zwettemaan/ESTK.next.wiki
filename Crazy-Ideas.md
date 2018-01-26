@@ -57,3 +57,22 @@ The most interesting entry points I see are:
 0000000000046530 T ScScript::Debugger::~Debugger()
 0000000000046500 T ScScript::Debugger::~Debugger()
 ```
+
+The framework AdobeScCore is what provides ScCore. Some interesting functions are shown below. I assume 'ASInterface' stands for 'Action Script Interface'.
+
+```
+000000000006efb0 T ScCore::DebugBreak()
+00000000000732d0 T ScCore::ASInterface::getVersion()
+0000000000073810 T ScCore::ASInterface::invalidate()
+0000000000073d80 T ScCore::ASInterface::createASObject(ScCore::String const&, ScCore::Array const&, bool, ScCore::Error*)
+0000000000073bf0 T ScCore::ASInterface::getASClassObject(ScCore::String const&, ScCore::Error*)
+0000000000073310 T ScCore::ASInterface::getCurrentEngine()
+00000000000736d0 T ScCore::ASInterface::ASInterface(long, ScCore::String const&, ScCore::LiveObject*, bool)
+0000000000073520 T ScCore::ASInterface::ASInterface(long, ScCore::String const&, ScScript::Engine&, bool)
+0000000000073530 T ScCore::ASInterface::ASInterface(long, ScCore::String const&, ScCore::LiveObject*, bool)
+0000000000073330 T ScCore::ASInterface::ASInterface(long, ScCore::String const&, ScScript::Engine&, bool)
+00000000000737b0 T ScCore::ASInterface::~ASInterface()
+0000000000073790 T ScCore::ASInterface::~ASInterface()
+00000000000736e0 T ScCore::ASInterface::~ASInterface()
+```
+
