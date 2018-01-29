@@ -30,13 +30,6 @@ Types:
 	ScCore::FileWrapper
 	ScCore::Heap
 	ScCore::Listener
-	ScCore::LiveArray
-	ScCore::LiveBase
-	ScCore::LiveCollection
-	ScCore::LiveComponent
-	ScCore::LiveMessage
-	ScCore::LiveObject
-	ScCore::LivePropertyManager
 	ScCore::Localizer
 	ScCore::Lockable
 	ScCore::Message
@@ -50,6 +43,14 @@ Types:
 	ScCore::UnitConverter
 	ScCore::XML
 
+	ScCore::LiveArray
+	ScCore::LiveBase
+	ScCore::LiveCollection
+	ScCore::LiveComponent
+	ScCore::LiveMessage
+	ScCore::LiveObject
+	ScCore::LivePropertyManager
+	
 	ScScript::API
 
 	ScScript::Node
