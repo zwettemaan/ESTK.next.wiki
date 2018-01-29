@@ -49,32 +49,35 @@ Types:
 	ScCore::TypeInfo
 	ScCore::UnitConverter
 	ScCore::XML
+
 	ScScript::API
+
+	ScScript::Node
+	ScScript::EmptyNode
 	ScScript::BinaryNode
+	ScScript::LabelNode
+	ScScript::ListNode
+	ScScript::ScopeNode
+	ScScript::TernaryNode
+	ScScript::UnaryNode
+
 	ScScript::BreakpointInfo
 	ScScript::Callback
 	ScScript::DebugAPI
 	ScScript::Debugger
 	ScScript::Dispatcher
-	ScScript::EmptyNode
 	ScScript::Engine
 	ScScript::ESContext
 	ScScript::FileDisp
 	ScScript::GlobalDialogs
 	ScScript::HiliteAPI
-	ScScript::LabelNode
-	ScScript::ListNode
 	ScScript::LiveObjectAPI
-	ScScript::Node
 	ScScript::ParserAPI
 	ScScript::Preprocessor
 	ScScript::RuntimeError
 	ScScript::ScopeInfo
-	ScScript::ScopeNode
 	ScScript::Script
 	ScScript::ScriptContainer
-	ScScript::TernaryNode
-	ScScript::UnaryNode
 	ScScript::ValidateData
 
 C functions in ScCore:
@@ -97,31 +100,6 @@ C++ Methods:
 	ScCore::Allocator::flush()
 	ScCore::Allocator::get()
 	ScCore::Allocator::set(ScCore::Allocator*)
-
-	ScCore::Array::Array()
-	ScCore::Array::Array(ScCore::Array const&)
-	ScCore::Array::Array(unsigned int)
-	ScCore::Array::Data::create(unsigned int)
-	ScCore::Array::Data::Data(ScCore::Array::Data const&, unsigned int)
-	ScCore::Array::Data::Data(unsigned int)
-	ScCore::Array::Data::grow(unsigned int)
-	ScCore::Array::Data::~Data()
-	ScCore::Array::deleteAt(unsigned int)
-	ScCore::Array::get(unsigned int) const
-	ScCore::Array::getData() const
-	ScCore::Array::insertAt(unsigned int, unsigned int)
-	ScCore::Array::isDefined(unsigned int) const
-	ScCore::Array::length() const
-	ScCore::Array::makeUnique()
-	ScCore::Array::operator=(ScCore::Array const&)
-	ScCore::Array::operator==(ScCore::Array const&) const
-	ScCore::Array::operator[](unsigned int)
-	ScCore::Array::parse(ScCore::String const&, int)
-	ScCore::Array::removeAt(unsigned int, unsigned int)
-	ScCore::Array::safeGet(unsigned int)
-	ScCore::Array::setLength(unsigned int)
-	ScCore::Array::unique(unsigned int)
-	ScCore::Array::~Array()
 
 	ScCore::ASInterface::ASInterface(long, ScCore::String const&, ScCore::LiveObject*, bool)
 	ScCore::ASInterface::ASInterface(long, ScCore::String const&, ScScript::Engine&, bool)
@@ -147,11 +125,6 @@ C++ Methods:
 	ScCore::ASPackage::notify(ScCore::Message&)
 	ScCore::ASPackage::resolve(ScCore::ASInterface&, ScCore::String const&, ScCore::String const&, ScCore::LiveObject&, int&)
 	ScCore::ASPackage::~ASPackage()
-
-	ScCore::BasicArray::BasicArray()
-	ScCore::BasicArray::operator[](unsigned int) const
-	ScCore::BasicArray::toString(ScCore::String&) const
-	ScCore::BasicArray::~BasicArray()
 
 	ScCore::Broadcaster::addListener(ScCore::Listener&, int)
 	ScCore::Broadcaster::broadcast(int) const
@@ -216,28 +189,6 @@ C++ Methods:
 	ScCore::Dialogs::prompt(ScCore::String const&, ScCore::String const&, ScCore::Variant&)
 	ScCore::Dialogs::setAppModality(bool)
 	ScCore::Dialogs::setAppModalityCallback(void (*)(bool))
-
-	ScCore::Dictionary::addSubDictionary(ScCore::Dictionary&)
-	ScCore::Dictionary::addTable(ScCore::LivePropertyInfo const&, char const*, char const*)
-	ScCore::Dictionary::addTables(ScCore::LivePropertyInfos const*)
-	ScCore::Dictionary::Dictionary(int)
-	ScCore::Dictionary::Dictionary(ScCore::String const&, bool, int)
-	ScCore::Dictionary::Dictionary(ScCore::String const&, int)
-	ScCore::Dictionary::get()
-	ScCore::Dictionary::get(ScCore::String const&)
-	ScCore::Dictionary::getAll()
-	ScCore::Dictionary::getClasses(ScCore::String const&, ScCore::TSimpleArray<ScCore::String const>&)
-	ScCore::Dictionary::getClassInfo(ScCore::String const&)
-	ScCore::Dictionary::getClassXML(ScCore::String const&)
-	ScCore::Dictionary::getDateTimeStampAsISO() const
-	ScCore::Dictionary::getGroups(ScCore::TSimpleArray<ScCore::String const>&)
-	ScCore::Dictionary::getName() const
-	ScCore::Dictionary::isDefault() const
-	ScCore::Dictionary::removeSubDictionary(ScCore::Dictionary&)
-	ScCore::Dictionary::set(ScCore::Dictionary*)
-	ScCore::Dictionary::toXML(ScCore::String const*)
-	ScCore::Dictionary::~Dictionary()
-
 	ScCore::Encoder::add(ScCore::Encoder const&)
 	ScCore::Encoder::addAlias(char const*, char const*)
 	ScCore::Encoder::addAlias(ScCore::Encoder const&, char const*)
@@ -446,43 +397,6 @@ C++ Methods:
 	ScCore::getVersion()
 
 	ScCore::Globals::get()
-
-	ScCore::HashTable::erase()
-	ScCore::HashTable::find(ScCore::String const&, bool) const
-	ScCore::HashTable::findItem(ScCore::String const&, bool) const
-	ScCore::HashTable::findKey(long) const
-	ScCore::HashTable::forEach(bool (*)(ScCore::String const&, long*, long), long)
-	ScCore::HashTable::getData(ScCore::SimpleArray&) const
-	ScCore::HashTable::getKeys(ScCore::TSimpleArray<ScCore::String const>&) const
-	ScCore::HashTable::HashTable()
-	ScCore::HashTable::HashTable(ScCore::HashTable const&)
-	ScCore::HashTable::hasKey(ScCore::String const&, bool) const
-	ScCore::HashTable::operator+=(ScCore::HashTable const&)
-	ScCore::HashTable::operator=(ScCore::HashTable const&)
-	ScCore::HashTable::operator==(ScCore::HashTable const&) const
-	ScCore::HashTable::remove(ScCore::String const&, bool)
-	ScCore::HashTable::removeData(long)
-	ScCore::HashTable::set(ScCore::String const&, long, bool)
-	ScCore::HashTable::smartGrow()
-	ScCore::HashTable::smartShrink()
-	ScCore::HashTable::~HashTable()
-
-	ScCore::Heap::flushCache()
-	ScCore::Heap::getCacheSize()
-	ScCore::Heap::getMemoryStatistics(int&, int&)
-	ScCore::Heap::Heap(ScCore::Heap const&)
-	ScCore::Heap::operator delete(void*)
-	ScCore::Heap::operator delete(void*, char const*, int)
-	ScCore::Heap::operator delete[](void*)
-	ScCore::Heap::operator delete[](void*, char const*, int)
-	ScCore::Heap::operator new(unsigned long)
-	ScCore::Heap::operator new(unsigned long, char const*, int)
-	ScCore::Heap::operator new[](unsigned long)
-	ScCore::Heap::operator new[](unsigned long, char const*, int)
-	ScCore::Heap::operator=(ScCore::Heap const&)
-	ScCore::Heap::reAlloc(void*, unsigned long)
-	ScCore::Heap::setCacheSize(int)
-
 	ScCore::InitTerm::atExit(void (*)())
 	ScCore::InitTerm::enableUI(bool)
 	ScCore::InitTerm::exit()
@@ -721,48 +635,6 @@ C++ Methods:
 	ScCore::ServiceInfo::getState() const
 	ScCore::ServiceInfo::getTypeInfo2() const
 	ScCore::ServiceInfo::toXML() const
-
-	ScCore::SimpleArray::append(long)
-	ScCore::SimpleArray::clear()
-	ScCore::SimpleArray::copy(int, int) const
-	ScCore::SimpleArray::forEach(void (*)(int, long*, long), long) const
-	ScCore::SimpleArray::indexOf(long) const
-	ScCore::SimpleArray::insert(long, int)
-	ScCore::SimpleArray::insertGap(int, int)
-	ScCore::SimpleArray::makeUnique()
-	ScCore::SimpleArray::merge(ScCore::SimpleArray const&, bool)
-	ScCore::SimpleArray::operator+=(ScCore::SimpleArray const&)
-	ScCore::SimpleArray::operator=(ScCore::SimpleArray const&)
-	ScCore::SimpleArray::operator==(ScCore::SimpleArray const&) const
-	ScCore::SimpleArray::remove(long)
-	ScCore::SimpleArray::removeAt(int)
-	ScCore::SimpleArray::removeGap(int, int)
-	ScCore::SimpleArray::setIncrement(int)
-	ScCore::SimpleArray::setSize(int)
-	ScCore::SimpleArray::SimpleArray()
-	ScCore::SimpleArray::SimpleArray(ScCore::SimpleArray const&)
-	ScCore::SimpleArray::unique()
-	ScCore::SimpleArray::~SimpleArray()
-
-	ScCore::SparseArray::erase()
-	ScCore::SparseArray::find(long) const
-	ScCore::SparseArray::findItem(long) const
-	ScCore::SparseArray::findKey(long) const
-	ScCore::SparseArray::forEach(bool (*)(long, long*, long), long)
-	ScCore::SparseArray::getData(ScCore::SimpleArray&) const
-	ScCore::SparseArray::getKeys(ScCore::SimpleArray&) const
-	ScCore::SparseArray::hasKey(long) const
-	ScCore::SparseArray::operator+=(ScCore::SparseArray const&)
-	ScCore::SparseArray::operator=(ScCore::SparseArray const&)
-	ScCore::SparseArray::operator==(ScCore::SparseArray const&) const
-	ScCore::SparseArray::remove(long)
-	ScCore::SparseArray::removeData(long)
-	ScCore::SparseArray::set(long, long)
-	ScCore::SparseArray::smartGrow()
-	ScCore::SparseArray::smartShrink()
-	ScCore::SparseArray::SparseArray()
-	ScCore::SparseArray::SparseArray(ScCore::SparseArray const&)
-	ScCore::SparseArray::~SparseArray()
 
 	ScCore::String::adjust(int)
 	ScCore::String::append(char const*, int)
@@ -1108,14 +980,137 @@ C++ Methods:
 	ScCore::XML::xpath_r(ScCore::String const&, ScCore::Variant&, ScCore::Error&, ScCore::THashTable<ScCore::String> const*) const
 	ScCore::XML::~XML()
 
-	ScGetErrorMsg(int, ScCore::String&)
 
-	ScScript::BinaryNode::BinaryNode(ScScript::ScanInfo const&, ScScript::Node*, ScScript::Node*)
-	ScScript::BinaryNode::dump(ScScript::Engine&, int)
-	ScScript::BinaryNode::foldConstants()
-	ScScript::BinaryNode::toBinaryNode() const
-	ScScript::BinaryNode::toString() const
-	ScScript::BinaryNode::~BinaryNode()
+	ScCore::Array::Array()
+	ScCore::Array::Array(ScCore::Array const&)
+	ScCore::Array::Array(unsigned int)
+	ScCore::Array::Data::create(unsigned int)
+	ScCore::Array::Data::Data(ScCore::Array::Data const&, unsigned int)
+	ScCore::Array::Data::Data(unsigned int)
+	ScCore::Array::Data::grow(unsigned int)
+	ScCore::Array::Data::~Data()
+	ScCore::Array::deleteAt(unsigned int)
+	ScCore::Array::get(unsigned int) const
+	ScCore::Array::getData() const
+	ScCore::Array::insertAt(unsigned int, unsigned int)
+	ScCore::Array::isDefined(unsigned int) const
+	ScCore::Array::length() const
+	ScCore::Array::makeUnique()
+	ScCore::Array::operator=(ScCore::Array const&)
+	ScCore::Array::operator==(ScCore::Array const&) const
+	ScCore::Array::operator[](unsigned int)
+	ScCore::Array::parse(ScCore::String const&, int)
+	ScCore::Array::removeAt(unsigned int, unsigned int)
+	ScCore::Array::safeGet(unsigned int)
+	ScCore::Array::setLength(unsigned int)
+	ScCore::Array::unique(unsigned int)
+	ScCore::Array::~Array()
+
+	ScCore::BasicArray::BasicArray()
+	ScCore::BasicArray::operator[](unsigned int) const
+	ScCore::BasicArray::toString(ScCore::String&) const
+	ScCore::BasicArray::~BasicArray()
+
+	ScCore::Dictionary::addSubDictionary(ScCore::Dictionary&)
+	ScCore::Dictionary::addTable(ScCore::LivePropertyInfo const&, char const*, char const*)
+	ScCore::Dictionary::addTables(ScCore::LivePropertyInfos const*)
+	ScCore::Dictionary::Dictionary(int)
+	ScCore::Dictionary::Dictionary(ScCore::String const&, bool, int)
+	ScCore::Dictionary::Dictionary(ScCore::String const&, int)
+	ScCore::Dictionary::get()
+	ScCore::Dictionary::get(ScCore::String const&)
+	ScCore::Dictionary::getAll()
+	ScCore::Dictionary::getClasses(ScCore::String const&, ScCore::TSimpleArray<ScCore::String const>&)
+	ScCore::Dictionary::getClassInfo(ScCore::String const&)
+	ScCore::Dictionary::getClassXML(ScCore::String const&)
+	ScCore::Dictionary::getDateTimeStampAsISO() const
+	ScCore::Dictionary::getGroups(ScCore::TSimpleArray<ScCore::String const>&)
+	ScCore::Dictionary::getName() const
+	ScCore::Dictionary::isDefault() const
+	ScCore::Dictionary::removeSubDictionary(ScCore::Dictionary&)
+	ScCore::Dictionary::set(ScCore::Dictionary*)
+	ScCore::Dictionary::toXML(ScCore::String const*)
+	ScCore::Dictionary::~Dictionary()
+
+	ScCore::HashTable::erase()
+	ScCore::HashTable::find(ScCore::String const&, bool) const
+	ScCore::HashTable::findItem(ScCore::String const&, bool) const
+	ScCore::HashTable::findKey(long) const
+	ScCore::HashTable::forEach(bool (*)(ScCore::String const&, long*, long), long)
+	ScCore::HashTable::getData(ScCore::SimpleArray&) const
+	ScCore::HashTable::getKeys(ScCore::TSimpleArray<ScCore::String const>&) const
+	ScCore::HashTable::HashTable()
+	ScCore::HashTable::HashTable(ScCore::HashTable const&)
+	ScCore::HashTable::hasKey(ScCore::String const&, bool) const
+	ScCore::HashTable::operator+=(ScCore::HashTable const&)
+	ScCore::HashTable::operator=(ScCore::HashTable const&)
+	ScCore::HashTable::operator==(ScCore::HashTable const&) const
+	ScCore::HashTable::remove(ScCore::String const&, bool)
+	ScCore::HashTable::removeData(long)
+	ScCore::HashTable::set(ScCore::String const&, long, bool)
+	ScCore::HashTable::smartGrow()
+	ScCore::HashTable::smartShrink()
+	ScCore::HashTable::~HashTable()
+
+	ScCore::Heap::flushCache()
+	ScCore::Heap::getCacheSize()
+	ScCore::Heap::getMemoryStatistics(int&, int&)
+	ScCore::Heap::Heap(ScCore::Heap const&)
+	ScCore::Heap::operator delete(void*)
+	ScCore::Heap::operator delete(void*, char const*, int)
+	ScCore::Heap::operator delete[](void*)
+	ScCore::Heap::operator delete[](void*, char const*, int)
+	ScCore::Heap::operator new(unsigned long)
+	ScCore::Heap::operator new(unsigned long, char const*, int)
+	ScCore::Heap::operator new[](unsigned long)
+	ScCore::Heap::operator new[](unsigned long, char const*, int)
+	ScCore::Heap::operator=(ScCore::Heap const&)
+	ScCore::Heap::reAlloc(void*, unsigned long)
+	ScCore::Heap::setCacheSize(int)
+
+	ScCore::SimpleArray::append(long)
+	ScCore::SimpleArray::clear()
+	ScCore::SimpleArray::copy(int, int) const
+	ScCore::SimpleArray::forEach(void (*)(int, long*, long), long) const
+	ScCore::SimpleArray::indexOf(long) const
+	ScCore::SimpleArray::insert(long, int)
+	ScCore::SimpleArray::insertGap(int, int)
+	ScCore::SimpleArray::makeUnique()
+	ScCore::SimpleArray::merge(ScCore::SimpleArray const&, bool)
+	ScCore::SimpleArray::operator+=(ScCore::SimpleArray const&)
+	ScCore::SimpleArray::operator=(ScCore::SimpleArray const&)
+	ScCore::SimpleArray::operator==(ScCore::SimpleArray const&) const
+	ScCore::SimpleArray::remove(long)
+	ScCore::SimpleArray::removeAt(int)
+	ScCore::SimpleArray::removeGap(int, int)
+	ScCore::SimpleArray::setIncrement(int)
+	ScCore::SimpleArray::setSize(int)
+	ScCore::SimpleArray::SimpleArray()
+	ScCore::SimpleArray::SimpleArray(ScCore::SimpleArray const&)
+	ScCore::SimpleArray::unique()
+	ScCore::SimpleArray::~SimpleArray()
+
+	ScCore::SparseArray::erase()
+	ScCore::SparseArray::find(long) const
+	ScCore::SparseArray::findItem(long) const
+	ScCore::SparseArray::findKey(long) const
+	ScCore::SparseArray::forEach(bool (*)(long, long*, long), long)
+	ScCore::SparseArray::getData(ScCore::SimpleArray&) const
+	ScCore::SparseArray::getKeys(ScCore::SimpleArray&) const
+	ScCore::SparseArray::hasKey(long) const
+	ScCore::SparseArray::operator+=(ScCore::SparseArray const&)
+	ScCore::SparseArray::operator=(ScCore::SparseArray const&)
+	ScCore::SparseArray::operator==(ScCore::SparseArray const&) const
+	ScCore::SparseArray::remove(long)
+	ScCore::SparseArray::removeData(long)
+	ScCore::SparseArray::set(long, long)
+	ScCore::SparseArray::smartGrow()
+	ScCore::SparseArray::smartShrink()
+	ScCore::SparseArray::SparseArray()
+	ScCore::SparseArray::SparseArray(ScCore::SparseArray const&)
+	ScCore::SparseArray::~SparseArray()
+
+	ScGetErrorMsg(int, ScCore::String&)
 
 	ScScript::BreakpointInfo::BreakpointInfo()
 	ScScript::BreakpointInfo::BreakpointInfo(ScScript::BreakpointInfo const&)
@@ -1206,8 +1201,6 @@ C++ Methods:
 	ScScript::Dispatcher::subClass(ScScript::Dispatcher&)
 	ScScript::Dispatcher::~Dispatcher()
 
-	ScScript::EmptyNode::EmptyNode(ScScript::ScanInfo const&)
-
 	ScScript::Engine::clearError()
 	ScScript::Engine::clone(ScScript::Engine**) const
 	ScScript::Engine::createEngine(ScScript::Engine::Type)
@@ -1262,36 +1255,11 @@ C++ Methods:
 	ScScript::InitTerm::init()
 	ScScript::InitTerm::isInitialized()
 
-	ScScript::LabelNode::dump(ScScript::Engine&, int)
-	ScScript::LabelNode::LabelNode(ScScript::ScanInfo const&)
-	ScScript::LabelNode::toLabelNode() const
-	ScScript::LabelNode::toString() const
-	ScScript::LabelNode::~LabelNode()
-
-	ScScript::ListNode::dump(ScScript::Engine&, int)
-	ScScript::ListNode::foldConstants()
-	ScScript::ListNode::ListNode(ScScript::ScanInfo const&)
-	ScScript::ListNode::toListNode() const
-	ScScript::ListNode::toString() const
-	ScScript::ListNode::~ListNode()
-
 	ScScript::LiveObjectAPI::getGlobalObject() const
 	ScScript::LiveObjectAPI::getXML(ScCore::Variant const&) const
 	ScScript::LiveObjectAPI::LiveObjectAPI(ScScript::Engine&)
 	ScScript::LiveObjectAPI::makeXMLObject(ScCore::XML const&, ScCore::Variant&) const
 	ScScript::LiveObjectAPI::setGlobalObject(ScCore::LiveObject&) const
-
-	ScScript::Node::dump(ScScript::Engine&, int)
-	ScScript::Node::foldConstants()
-	ScScript::Node::Node(ScScript::ScanInfo const&)
-	ScScript::Node::toBinaryNode() const
-	ScScript::Node::toLabelNode() const
-	ScScript::Node::toListNode() const
-	ScScript::Node::toScopeNode() const
-	ScScript::Node::toString() const
-	ScScript::Node::toTernaryNode() const
-	ScScript::Node::toUnaryNode() const
-	ScScript::Node::~Node()
 
 	ScScript::ParserAPI::decompile(ScScript::ScopeNode const&) const
 	ScScript::ParserAPI::enablePreProcessor(bool)
@@ -1323,12 +1291,6 @@ C++ Methods:
 	ScScript::ScopeInfo::ScopeInfo()
 	ScScript::ScopeInfo::~ScopeInfo()
 
-	ScScript::ScopeNode::dump(ScScript::Engine&, int)
-	ScScript::ScopeNode::ScopeNode(ScScript::ScanInfo const&)
-	ScScript::ScopeNode::toScopeNode() const
-	ScScript::ScopeNode::toString() const
-	ScScript::ScopeNode::~ScopeNode()
-
 	ScScript::Script::isValidLine(ScScript::Script const&, int)
 	ScScript::Script::~Script()
 
@@ -1351,6 +1313,54 @@ C++ Methods:
 	ScScript::ScriptContainer::ScriptContainer(bool)
 	ScScript::ScriptContainer::~ScriptContainer()
 
+	ScScript::ValidateData::createValidateVTable()
+	ScScript::ValidateData::init()
+	ScScript::ValidateData::test_1()
+	ScScript::ValidateData::test_2()
+	ScScript::ValidateData::test_3()
+	ScScript::ValidateData::throwException()
+	ScScript::ValidateData::~ValidateData()
+
+	ScScript::Node::dump(ScScript::Engine&, int)
+	ScScript::Node::foldConstants()
+	ScScript::Node::Node(ScScript::ScanInfo const&)
+	ScScript::Node::toBinaryNode() const
+	ScScript::Node::toLabelNode() const
+	ScScript::Node::toListNode() const
+	ScScript::Node::toScopeNode() const
+	ScScript::Node::toString() const
+	ScScript::Node::toTernaryNode() const
+	ScScript::Node::toUnaryNode() const
+	ScScript::Node::~Node()
+
+	ScScript::BinaryNode::BinaryNode(ScScript::ScanInfo const&, ScScript::Node*, ScScript::Node*)
+	ScScript::BinaryNode::dump(ScScript::Engine&, int)
+	ScScript::BinaryNode::foldConstants()
+	ScScript::BinaryNode::toBinaryNode() const
+	ScScript::BinaryNode::toString() const
+	ScScript::BinaryNode::~BinaryNode()
+
+	ScScript::EmptyNode::EmptyNode(ScScript::ScanInfo const&)
+
+	ScScript::LabelNode::dump(ScScript::Engine&, int)
+	ScScript::LabelNode::LabelNode(ScScript::ScanInfo const&)
+	ScScript::LabelNode::toLabelNode() const
+	ScScript::LabelNode::toString() const
+	ScScript::LabelNode::~LabelNode()
+
+	ScScript::ListNode::dump(ScScript::Engine&, int)
+	ScScript::ListNode::foldConstants()
+	ScScript::ListNode::ListNode(ScScript::ScanInfo const&)
+	ScScript::ListNode::toListNode() const
+	ScScript::ListNode::toString() const
+	ScScript::ListNode::~ListNode()
+
+	ScScript::ScopeNode::dump(ScScript::Engine&, int)
+	ScScript::ScopeNode::ScopeNode(ScScript::ScanInfo const&)
+	ScScript::ScopeNode::toScopeNode() const
+	ScScript::ScopeNode::toString() const
+	ScScript::ScopeNode::~ScopeNode()
+
 	ScScript::TernaryNode::dump(ScScript::Engine&, int)
 	ScScript::TernaryNode::foldConstants()
 	ScScript::TernaryNode::TernaryNode(ScScript::ScanInfo const&, ScScript::Node*, ScScript::Node*, ScScript::Node*)
@@ -1364,12 +1374,4 @@ C++ Methods:
 	ScScript::UnaryNode::toUnaryNode() const
 	ScScript::UnaryNode::UnaryNode(ScScript::ScanInfo const&, ScScript::Node*)
 	ScScript::UnaryNode::~UnaryNode()
-
-	ScScript::ValidateData::createValidateVTable()
-	ScScript::ValidateData::init()
-	ScScript::ValidateData::test_1()
-	ScScript::ValidateData::test_2()
-	ScScript::ValidateData::test_3()
-	ScScript::ValidateData::throwException()
-	ScScript::ValidateData::~ValidateData()
 ```
