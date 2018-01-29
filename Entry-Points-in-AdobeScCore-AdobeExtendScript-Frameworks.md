@@ -181,7 +181,6 @@ C++ Methods:
 	ScCore::Dialogs::alert(ScCore::String const&)
 	ScCore::Dialogs::alert(ScCore::String const&, ScCore::String const&)
 	ScCore::Dialogs::alert(ScCore::String const&, ScCore::String const&, bool)
-
 	ScCore::Dialogs::colorPicker(int)
 	ScCore::Dialogs::confirm(ScCore::String const&, bool)
 	ScCore::Dialogs::confirm(ScCore::String const&, ScCore::String const&, bool)
@@ -189,6 +188,7 @@ C++ Methods:
 	ScCore::Dialogs::prompt(ScCore::String const&, ScCore::String const&, ScCore::Variant&)
 	ScCore::Dialogs::setAppModality(bool)
 	ScCore::Dialogs::setAppModalityCallback(void (*)(bool))
+
 	ScCore::Encoder::add(ScCore::Encoder const&)
 	ScCore::Encoder::addAlias(char const*, char const*)
 	ScCore::Encoder::addAlias(ScCore::Encoder const&, char const*)
