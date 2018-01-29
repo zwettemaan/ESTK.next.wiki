@@ -1322,6 +1322,7 @@ C++ Methods:
 
 	ScScript::ScopeInfo::ScopeInfo()
 	ScScript::ScopeInfo::~ScopeInfo()
+
 	ScScript::ScopeNode::dump(ScScript::Engine&, int)
 	ScScript::ScopeNode::ScopeNode(ScScript::ScanInfo const&)
 	ScScript::ScopeNode::toScopeNode() const
