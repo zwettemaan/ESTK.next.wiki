@@ -2,6 +2,8 @@
 
 [Scratch Pad/Crazy Ideas](https://github.com/zwettemaan/ESTK.next/wiki/Crazy-Ideas)
 
+[How to interpret the .hpp files/](https://github.com/zwettemaan/ESTK.next/wiki/how-to-hpp-files)
+
 [Entry Points in AdobeScCore/AdobeExtendScript Frameworks](https://github.com/zwettemaan/ESTK.next/wiki/Entry-Points-in-AdobeScCore-AdobeExtendScript-Frameworks)
 
 [Calling AdobeScCore/AdobeExtendScript from C++ Command Line Tool](https://github.com/zwettemaan/ESTK.next/wiki/Command-Line-Wrapper)
