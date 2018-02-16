@@ -2,7 +2,7 @@
 
 [Scratch Pad/Crazy Ideas](https://github.com/zwettemaan/ESTK.next/wiki/Crazy-Ideas)
 
-[How to interpret the .hpp files](https://github.com/zwettemaan/ESTK.next/wiki/how-to-hpp-files)
+[How to interpret the .hpp files](https://github.com/zwettemaan/ESTK.next/wiki/How-To-Interpret-The-hpp-Files)
 
 [Entry Points in AdobeScCore/AdobeExtendScript Frameworks](https://github.com/zwettemaan/ESTK.next/wiki/Entry-Points-in-AdobeScCore-AdobeExtendScript-Frameworks)
 
