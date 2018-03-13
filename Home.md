@@ -7,3 +7,5 @@
 [Entry Points in AdobeScCore/AdobeExtendScript Frameworks](https://github.com/zwettemaan/ESTK.next/wiki/Entry-Points-in-AdobeScCore-AdobeExtendScript-Frameworks)
 
 [Calling AdobeScCore/AdobeExtendScript from C++ Command Line Tool](https://github.com/zwettemaan/ESTK.next/wiki/Command-Line-Wrapper)
+
+[HookCase - intercepting calls](https://github.com/steven-michaud/HookCase)
