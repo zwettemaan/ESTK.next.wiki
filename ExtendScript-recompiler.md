@@ -27,4 +27,4 @@ where the added code interacts with a debugger or inspector which can be written
 
 Such recompiler would be a bit similar to how TypeScript and so on are done: they compile more complex ...Script languages down to less complex ...Script languages.
 
-For debugging, you'd run your script with a 'ESTK.next' tool which would recompile the .jsx into an instrumented .jsx. This instrumented .jsx would then be run with the application's ExtendScript engine, and the debugger/stepper/inspecter would be 'grafted on' to the data provided by the __ESTKNXT__ module.
+For debugging, you'd run your script with a 'ESTK.next' tool which would recompile the .jsx into an instrumented .jsx. This instrumented .jsx would then be run with the application's ExtendScript engine, and the debugger/stepper/inspecter would be 'grafted on' to the data provided by the ___ESTKNXT___ module.
