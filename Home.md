@@ -1,3 +1,5 @@
+[ESTK recompiler](https://github.com/zwettemaan/ESTK.next/wiki/ESTK-re-compiler)
+
 [Studying the ESTK JavaScript](https://github.com/zwettemaan/ESTK.next/wiki/Studying-the-ESTK-JavaScript)
 
 [Scratch Pad/Crazy Ideas](https://github.com/zwettemaan/ESTK.next/wiki/Crazy-Ideas)
