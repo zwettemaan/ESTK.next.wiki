@@ -1,4 +1,4 @@
-[ESTK recompiler](https://github.com/zwettemaan/ESTK.next/wiki/ESTK-re-compiler)
+[ExtendScript recompiler](https://github.com/zwettemaan/ESTK.next/wiki/ESTK-re-compiler)
 
 [Studying the ESTK JavaScript](https://github.com/zwettemaan/ESTK.next/wiki/Studying-the-ESTK-JavaScript)
 
