@@ -11,9 +11,9 @@ b = a + 12;
 would be recompiled to (this is made up, just to show the idea):
 ```
 _ESNX_.setVal("a",1);
-_ESNX_.setLine(1);
+_ESNX_.atLine(1);
 _ESNX_.setVal("b",_ESNX_.getVal("a + 12"));
-_ESNX_.setLine(2);
+_ESNX_.atLine(2);
 ...
 ```
 
