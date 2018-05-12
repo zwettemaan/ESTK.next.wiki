@@ -14,7 +14,7 @@ for (idx = 0; idx < 12; idx++) {
 would be recompiled to (this is made up, just to show the idea):
 ```
 _ESNX_.atLine(1);
-_ESNX_.setVal("a",1);
+_ESNX_.setVal("a",_ESNX_.getVal("1"));
 _ESNX_.atLine(2);
 _ESNX_.setVal("b",_ESNX_.getVal("a + 12"));
 _ESNX_.atLine(3);
