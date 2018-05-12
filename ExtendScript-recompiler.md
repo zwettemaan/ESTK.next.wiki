@@ -10,21 +10,16 @@ b = a + 12;
 
 would be recompiled to (this is made up, just to show the idea):
 ```
-_ESTKNXT_.setLine(1);
-_ESTKNXT_.snapshotVarSpace();
-_ESTKNXT_.breakBefore();
+_ESNX_.setVal("a",1);
+_ESNX_.setLine(1);
 a = 1;
-_ESTKNXT_.setLine(2);
-_ESTKNXT_.snapshotVarSpace();
-_ESTKNXT_.breakBefore();
-b = a + 12;
-_ESTKNXT_.setLine(3);
-_ESTKNXT_.snapshotVarSpace();
-_ESTKNXT_.breakBefore();
+_ESNX_.setVal("b",_ESNX_.getVal("a + 12"));
+_ESNX_.setLine(2);
+...
 ```
 
-where the added code interacts with a debugger or inspector which can be written in any kind of environment (JavaScript, Node, Xojo, Java, Swift...)
+The setLine calls would interact with the user if there is a breakpoint on that line. If there is a breakpoint, the script is frozen into a holding pattern (e.g. an input command, a tight loop,...) and inspection is done via eval(...) into the live, frozen script.
 
 Such recompiler would be a bit similar to how TypeScript and so on are done: they compile more complex ...Script languages down to less complex ...Script languages.
 
-For debugging, you'd run your script with a 'ESTK.next' tool which would recompile the .jsx into an instrumented .jsx. This instrumented .jsx would then be run with the application's ExtendScript engine, and the debugger/stepper/inspecter would be 'grafted on' to the data provided by the `_ESTKNXT_` module.
+For debugging, you'd run your script with a 'ESTK.next' tool which would recompile the .jsx into an instrumented .jsx. This instrumented .jsx would then be run normally in the application's ExtendScript engine, and the debugger/stepper/inspecter would be 'grafted on' to the data provided by the `_ESNX_` module.
