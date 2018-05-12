@@ -6,6 +6,9 @@ For example, the script
 ```
 a = 1;
 b = a + 12;
+for (idx = 0; idx < 12; idx++) {
+  app.activeDocument.allPageItems[idx].label = "Lbl" + idx;
+}
 ```
 
 would be recompiled to (this is made up, just to show the idea):
@@ -14,6 +17,9 @@ _ESNX_.setVal("a",1);
 _ESNX_.atLine(1);
 _ESNX_.setVal("b",_ESNX_.getVal("a + 12"));
 _ESNX_.atLine(2);
+for (_ESNX_.setVal("idx", 0); _ESNX_.getVal("idx < 12"); _ESNX_.getVal("idx++")) {
+  _ESNX_.setVal("app.activeDocument.allPageItems[idx].label", _ESNX_.getVal("\"Lbl\" + idx"));
+}
 ...
 ```
 
