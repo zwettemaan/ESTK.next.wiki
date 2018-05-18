@@ -1,6 +1,6 @@
 When Apple switches to pure 64 bit, Mac users of ExtendScript Toolkit (ESTK) might be facing some problems. ExtendScript Toolkit is still the only way you can debug ExtendScript scripts, and if it becomes unavailable, that would be a bother.
 
-We don't know what Adobe will do, but my bet is that we'll see ESTK slowly disappear.
+We don't know what Adobe will do, but my bet is that we'll see ESTK disappear.
 
 As a Mac user needing ESTK you have the following options:
 
