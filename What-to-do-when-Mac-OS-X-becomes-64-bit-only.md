@@ -20,6 +20,8 @@ The idea here is to recompile ExtendScript into instrumented ExtendScript. This 
 
 It would enhance the existing ExtendScript interpreters with the necessary 'hooks' to allow debugging without ESTK.
 
+Currently, I have a basic tokenizer written in ExtendScript, with E4X still 'to do'. Once the tokenizer is complete, I'll do a parser and recompiler. I might hold off on E4X first, as to deliver a proof-of-concept before sinking too much effort into this.
+
 3b) Access the internal AdobeScCore and AdobeExtendScript frameworks.
 
 [AdobeScCore/AdobeExtendScript](https://github.com/zwettemaan/ESTK.next/wiki/Entry-Points-in-AdobeScCore-AdobeExtendScript-Frameworks)
