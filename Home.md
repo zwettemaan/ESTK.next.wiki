@@ -1,3 +1,5 @@
+[What to do when Mac OS X becomes 64-bit only](https://github.com/zwettemaan/ESTK.next/wiki/What-to-do-when-Mac-OS-X-becomes-64-bit-only)
+
 [ExtendScript recompiler](https://github.com/zwettemaan/ESTK.next/wiki/ExtendScript-recompiler)
 
 [Studying the ESTK JavaScript](https://github.com/zwettemaan/ESTK.next/wiki/Studying-the-ESTK-JavaScript)
